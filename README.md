@@ -1,1 +1,3 @@
-# fundai
+# Fundai
+
+An agentic research agent
